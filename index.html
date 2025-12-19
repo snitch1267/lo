@@ -267,6 +267,69 @@
             from { transform: rotate(0deg) scale(0.5); }
             to { transform: rotate(360deg) scale(1); }
         }
+
+        .info-panel {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(135deg, #fff 0%, #fff9f9 100%);
+            border-radius: 15px;
+            padding: 25px;
+            max-width: 350px;
+            box-shadow: 
+                0 10px 30px rgba(255, 105, 180, 0.2),
+                0 0 0 1px rgba(255, 182, 193, 0.3);
+            z-index: 50;
+            transition: all 0.3s ease;
+        }
+
+        .info-panel:hover {
+            transform: translateY(-5px);
+            box-shadow: 
+                0 15px 40px rgba(255, 105, 180, 0.25),
+                0 0 0 1px rgba(255, 182, 193, 0.4);
+        }
+
+        .info-panel h3 {
+            font-family: 'Dancing Script', cursive;
+            color: #ff1493;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            text-shadow: 1px 1px 2px rgba(255, 105, 180, 0.2);
+        }
+
+        .info-panel p {
+            font-size: 0.95em;
+            line-height: 1.6;
+            color: #555;
+            margin-bottom: 12px;
+        }
+
+        .info-panel .highlight {
+            background: linear-gradient(120deg, rgba(255, 105, 180, 0.1) 0%, rgba(255, 182, 193, 0.1) 100%);
+            padding: 12px;
+            border-radius: 8px;
+            border-left: 3px solid #ff69b4;
+            margin-top: 12px;
+            font-weight: 500;
+            color: #ff1493;
+        }
+
+        .info-panel .note {
+            font-size: 0.85em;
+            color: #888;
+            margin-top: 12px;
+            font-style: italic;
+        }
+
+        @media (max-width: 768px) {
+            .info-panel {
+                bottom: 15px;
+                right: 15px;
+                left: 15px;
+                max-width: none;
+            }
+        }
     </style>
 </head>
 <body>
@@ -301,6 +364,22 @@
                 With All My Love ❤️
             </div>
         </div>
+    </div>
+
+    <div class="info-panel">
+        <h3>GitHub Copilot Student Pack Info</h3>
+        <p>
+            <strong>What happens after your free trial ends?</strong>
+        </p>
+        <p>
+            When your GitHub Copilot Student Developer Pack free trial expires, your access to GitHub Copilot will automatically stop. The subscription will <strong>not auto-renew</strong> or charge you.
+        </p>
+        <div class="highlight">
+            ✨ Your trial will simply cancel automatically - no action needed!
+        </div>
+        <p class="note">
+            To continue using Copilot after the trial, you'll need to manually subscribe to a paid plan or renew your student benefits if still eligible.
+        </p>
     </div>
 
     <script>
